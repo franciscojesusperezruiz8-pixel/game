@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial;
+    background: black;
+}
+
+#menu {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#000, #020024);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#menu h1 {
+    color: cyan;
+    font-size: 60px;
+}
+
+#menu button {
+    padding: 15px 40px;
+    font-size: 20px;
+    background: cyan;
+    border: none;
+    cursor: pointer;
+}
+
+canvas {
+    display: none;
+}
